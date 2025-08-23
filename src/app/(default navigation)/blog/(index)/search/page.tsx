@@ -7,7 +7,7 @@ export const metadata: Metadata = {
 export default async function BlogSearchPage({
   searchParams,
 }: {
-  searchParams: Promise<{ [key: string]: string | string[] | undefined }>;
+  searchParams: Promise<{ search?: string }>;
 }) {
   const resolvedSearchParams = await searchParams;
 
